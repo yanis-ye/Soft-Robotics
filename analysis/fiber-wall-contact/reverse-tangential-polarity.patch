@@ -1,0 +1,11 @@
+--- a/sim/Swing/src/elasticRod.cpp
++++ b/sim/Swing/src/elasticRod.cpp
+@@ -224,7 +224,7 @@
+             // advertising the profile, because it is gated on active() and not on having
+             // been reached. The |M_r| <= M_s assertion passed trivially too, peak == M0
+             // == saturation exactly.
+-            const double tangMag = magnetizationRho.applyTo(M0, s, rodLength);
++            const double tangMag = -magnetizationRho.applyTo(M0, s, rodLength);
+             Vector3d e(x(4 * (i + 1) + 0) - x(4 * i + 0),
+ 
+                        x(4 * (i + 1) + 1) - x(4 * i + 1),

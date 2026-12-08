@@ -1,0 +1,9 @@
+case,steps_per_cycle,gap_mm,free_cycle1_threshold_mm,free_cycle1_wall,free_cycles2_4_threshold_mm,free_cycles2_4_wall,predicted_ms,predicted_wall,observed_ms,observed_wall,observed_minus_predicted_steps
+g2100-h,2048,2.1,2.70214166,outer,2.6344965,outer,5.4408482,outer,5.4408482,outer,0
+g2650-h,2048,2.65,2.70214166,outer,2.6344965,outer,5.9988839,outer,5.9988839,outer,0
+g2750-h,2048,2.75,2.70214166,outer,2.6344965,outer,,,,,
+g5000-h,2048,5.0,2.70214166,outer,2.6344965,outer,,,,,
+g2100-f,4096,2.1,2.71899719,outer,2.63449994,outer,5.3710937,outer,5.3710937,outer,0
+g2650-f,4096,2.65,2.71899719,outer,2.63449994,outer,5.9291295,outer,5.9291295,outer,0
+g2750-f,4096,2.75,2.71899719,outer,2.63449994,outer,,,,,
+g5000-f,4096,5.0,2.71899719,outer,2.63449994,outer,,,,,
