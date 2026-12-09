@@ -1,8 +1,8 @@
 diameter_um,force_uN,force_sd_uN,condition,source
-7.5,,,,
-15,185,40,in vivo; flat-polished tip,bioRxiv 10.1101/2020.09.21.306498 (text)
-25,,,,
-35,,,,
-50,,,,
-80,,,,
-100,1610,239,in vivo; flat-polished tip,bioRxiv 10.1101/2020.09.21.306498 (text)
+7.5,66,35,ex vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2B
+15,158,56,in vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2E
+25,305,105,in vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2E
+35,336,81,ex vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2B
+50,467,149,in vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2E
+80,850,124,in vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2E
+100,1611,166,in vivo; flat-polished tip,Obaid et al. PNAS 2026 Fig. 2E

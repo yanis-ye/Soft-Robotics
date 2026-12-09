@@ -1,0 +1,49 @@
+--- a/sim/Swing/src/world.cpp
++++ b/sim/Swing/src/world.cpp
+@@ -1693,7 +1693,7 @@
+ 			" appliedBx appliedBy appliedBz appliedCommandPhase appliedOrientationPhase appliedRotationSense"
+ 			" massCx massCy massCz flowRefX flowRefY flowRefZ"
+ 			" labDisp flowDisp relativeDisp PiRel physicalPen frictionPower normalDampingPower"
+-			" acceptedStep appliedFieldTime"
++			" acceptedStep appliedFieldTime outerNormalN innerNormalN minOuterGapM minInnerGapM"
+ 		         << endl;
+ 	if (!diagFile->good())
+ 	{
+@@ -1761,6 +1761,29 @@
+ 		physicalPen = m_externalContactForce->msfMaxPhysicalPenetration();
+ 		frictionPower = m_externalContactForce->msfFrictionPower();
+ 		dampingPower = m_externalContactForce->msfNormalDampingPower();
++	}
++	// Re-evaluate the two elastic wall reactions at the accepted configuration.
++	// This study uses straight concentric walls and zero normal damping. The
++	// activation band can carry force before the signed surface gap reaches zero.
++	double outerN = nan, innerN = nan, minOuterGap = nan, minInnerGap = nan;
++	if (p0ProgressPtr != NULL && channelCurvature == 0.0
++	 && channelEccentricity.squaredNorm() == 0.0 && contactNormalDamping == 0.0)
++	{
++		const Vector3d axis = channelAxis.normalized();
++		outerN = innerN = 0.0;
++		minOuterGap = minInnerGap = std::numeric_limits<double>::infinity();
++		for (int i = 0; i < rod->nv; ++i)
++		{
++			const Vector3d rel = rod->getVertex(i) - channelCenter;
++			const double radius = (rel - axis * axis.dot(rel)).norm();
++			const double outerGap = (channelOuterRadius - rodRadius) - radius;
++			const double innerGap = radius - (channelInnerRadius + rodRadius);
++			minOuterGap = std::min(minOuterGap, outerGap);
++			minInnerGap = std::min(minInnerGap, innerGap);
++			const double nodeK = stiffness * rod->voronoiLen(i);
++			outerN += nodeK * std::max(0.0, dBar - outerGap);
++			innerN += nodeK * std::max(0.0, dBar - innerGap);
++		}
+ 	}
+ 	const Vector3d massC = msf::p0MassWeightedCentroid(*rod);
+ 	const Vector3d flowRef = msf::p0MassWeightedBackgroundVelocity(
+@@ -1798,6 +1821,7 @@
+ 		         << " " << physicalPen << " " << frictionPower
+ 		         << " " << dampingPower
+ 		         << " " << (initialState ? 0 : 1) << " " << appliedTime
++		         << " " << outerN << " " << innerN << " " << minOuterGap << " " << minInnerGap
+ 		         << endl;
+ 	if (!diagFile->good())
+ 	{
