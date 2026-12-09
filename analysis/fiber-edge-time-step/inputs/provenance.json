@@ -1,0 +1,150 @@
+{
+  "2p18": {
+    "case": "edge-g1p80-n131072-m101-k2-p20",
+    "run_id": "7d2283d47d18797d17e98652deba0dcce977621835c163af6dd710b422758524",
+    "solver_sha256": "ac967852fc0c53dadda1facf0a78ddce355a6aacb11d71b26f02fb4975abf10a",
+    "common_sha256": "f5365df0970461e07e92bb934734dc68508069c9528147f50254445a39de5b90",
+    "mode_sha256": "aac58383be65f41fc3bafb45001b8f3fe527aa8537abbf1affb6277c258fad7a",
+    "mode_solver_overlay": {
+      "dataStride": 1024,
+      "driveAmplitudeT": 0.018,
+      "driveFieldLaw": "bho",
+      "driveFrequencyHz": 3.5,
+      "driveRotationSign": 1,
+      "freq": 3.5,
+      "magnetizationRhoCoeffs": "0.55,0.95",
+      "magnetizationRhoMode": "blocks",
+      "magnetizationRhoSegments": 2,
+      "p0InitialWallState": "free",
+      "saveRodData": true
+    },
+    "verified_contact_form": "edge",
+    "node_stride": 1024,
+    "verified_profile_blocks_base_to_tip": [
+      0.55,
+      0.95
+    ],
+    "base_model_source_commit": "3a5d646440f2fe62e1f5c88a45ffd178571476a3",
+    "cycles": {
+      "sha256": "2daaec1bdea957ccd9fe9c5fc306ddd42c9cdaa8c2fdd001c8cb4322bcf20684",
+      "rows": 20,
+      "size_bytes": 2339
+    },
+    "local_diagnostics": {
+      "sha256": "24b0f2a1c762d0b8128f8468f9bf373149d7d31aaa2e87ea4f77864706c9e3d6",
+      "rows": 2621442,
+      "size_bytes": 1900268168
+    }
+  },
+  "1p09": {
+    "case": "edge-g1p80-n262144-m101-k2-p20",
+    "run_id": "c55d9196001c64fc030581249b4b03f9d0a64bb0fd46c2659d2410494e262698",
+    "solver_sha256": "ac967852fc0c53dadda1facf0a78ddce355a6aacb11d71b26f02fb4975abf10a",
+    "common_sha256": "1976c81615ef40db80f624423697e2e6e7b50946871959981a423eb76b2002ca",
+    "mode_sha256": "aac58383be65f41fc3bafb45001b8f3fe527aa8537abbf1affb6277c258fad7a",
+    "mode_solver_overlay": {
+      "dataStride": 1024,
+      "driveAmplitudeT": 0.018,
+      "driveFieldLaw": "bho",
+      "driveFrequencyHz": 3.5,
+      "driveRotationSign": 1,
+      "freq": 3.5,
+      "magnetizationRhoCoeffs": "0.55,0.95",
+      "magnetizationRhoMode": "blocks",
+      "magnetizationRhoSegments": 2,
+      "p0InitialWallState": "free",
+      "saveRodData": true
+    },
+    "verified_contact_form": "edge",
+    "node_stride": 1024,
+    "verified_profile_blocks_base_to_tip": [
+      0.55,
+      0.95
+    ],
+    "base_model_source_commit": "3a5d646440f2fe62e1f5c88a45ffd178571476a3",
+    "cycles": {
+      "sha256": "d4f17a241f92e2f013d4216dbb2c891afef20e6572dfc8a5525310b87499fa90",
+      "rows": 20,
+      "size_bytes": 2344
+    },
+    "local_diagnostics": {
+      "sha256": "60e571bf0735249904839a1fa6fad37c8f420242007382a7331af784be344ecc",
+      "rows": 5242882,
+      "size_bytes": 3794477425
+    }
+  },
+  "2p18-prior": {
+    "case": "edge-g1p80-n131072-m101-k2",
+    "run_id": "b963eb1a17a6789acb2fed3aa8db0bb1e0c40ab7a50f66ac080a232ae9c09eeb",
+    "solver_sha256": "ac967852fc0c53dadda1facf0a78ddce355a6aacb11d71b26f02fb4975abf10a",
+    "common_sha256": "babc96c8a5424064be6d2a5cdde6d58b0f51038f185e4ad3e7fd2fb809d596dd",
+    "mode_sha256": "aac58383be65f41fc3bafb45001b8f3fe527aa8537abbf1affb6277c258fad7a",
+    "mode_solver_overlay": {
+      "dataStride": 256,
+      "driveAmplitudeT": 0.018,
+      "driveFieldLaw": "bho",
+      "driveFrequencyHz": 3.5,
+      "driveRotationSign": 1,
+      "freq": 3.5,
+      "magnetizationRhoCoeffs": "0.55,0.95",
+      "magnetizationRhoMode": "blocks",
+      "magnetizationRhoSegments": 2,
+      "p0InitialWallState": "free",
+      "saveRodData": true
+    },
+    "verified_contact_form": "edge",
+    "node_stride": 256,
+    "verified_profile_blocks_base_to_tip": [
+      0.55,
+      0.95
+    ],
+    "base_model_source_commit": "3a5d646440f2fe62e1f5c88a45ffd178571476a3",
+    "cycles": {
+      "sha256": "91ca61aaa8d3887f6838cd623eda0d2a65933e2681469291f87263d0be90d664",
+      "rows": 10,
+      "size_bytes": 1209
+    },
+    "local_diagnostics": {
+      "sha256": "ba5d9d42270d3a95e1827e757cc626d41150db6861a442f7bbbd70f1431fe322",
+      "rows": 1310722,
+      "size_bytes": 951628497
+    }
+  },
+  "1p90": {
+    "case": "edge-g1p90-n32768-m51-k2",
+    "run_id": "881c42c5c4a2f8be7139d93d47406ad3351d571d3bce5341be20ab64a399eaea",
+    "solver_sha256": "ac967852fc0c53dadda1facf0a78ddce355a6aacb11d71b26f02fb4975abf10a",
+    "common_sha256": "dd5f146b5358a47ca3aec44669e9bd292cd2f612a2a12a9f13702e9c7bf72239",
+    "mode_sha256": "aac58383be65f41fc3bafb45001b8f3fe527aa8537abbf1affb6277c258fad7a",
+    "mode_solver_overlay": {
+      "dataStride": 64,
+      "driveAmplitudeT": 0.018,
+      "driveFieldLaw": "bho",
+      "driveFrequencyHz": 3.5,
+      "driveRotationSign": 1,
+      "freq": 3.5,
+      "magnetizationRhoCoeffs": "0.55,0.95",
+      "magnetizationRhoMode": "blocks",
+      "magnetizationRhoSegments": 2,
+      "p0InitialWallState": "free",
+      "saveRodData": true
+    },
+    "verified_contact_form": "edge",
+    "node_stride": 64,
+    "verified_profile_blocks_base_to_tip": [
+      0.55,
+      0.95
+    ],
+    "base_model_source_commit": "3a5d646440f2fe62e1f5c88a45ffd178571476a3",
+    "cycles": {
+      "sha256": "b1237408536fc1ab1bedf953e0a087830e66eab70c047b0b40845e9701533a42",
+      "rows": 6,
+      "size_bytes": 755
+    },
+    "local_diagnostics": {
+      "sha256": "5561292f52183e35fb317405702f614969a921003245ae5fb7cd17e258ae82be",
+      "rows": 196610,
+      "size_bytes": 136983646
+    }
+  }
+}

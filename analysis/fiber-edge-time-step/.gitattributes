@@ -1,0 +1,3 @@
+inputs/**/p0_cycles.csv -text whitespace=cr-at-eol
+inputs/**/common.json -text whitespace=cr-at-eol
+inputs/**/mode.json -text whitespace=cr-at-eol

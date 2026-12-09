@@ -1,0 +1,5 @@
+{
+  "field_waveform": "horizontal_oscillation_18mT",
+  "frequency_hz": 3.5,
+  "initial_wall_state": "free"
+}

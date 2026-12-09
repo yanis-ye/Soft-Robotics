@@ -1,0 +1,10 @@
+{
+  "archived_case": "edge-g1p80-n131072-m101-k2",
+  "native_cycle_rows_compared": 10,
+  "native_cycles_byte_identical": true,
+  "diagnostic_rows_compared_including_t0": 1310722,
+  "diagnostic_prefix_bytes": 951628497,
+  "archived_diagnostic_sha256": "ba5d9d42270d3a95e1827e757cc626d41150db6861a442f7bbbd70f1431fe322",
+  "new_diagnostic_prefix_sha256": "ba5d9d42270d3a95e1827e757cc626d41150db6861a442f7bbbd70f1431fe322",
+  "diagnostic_bytes_identical": true
+}
