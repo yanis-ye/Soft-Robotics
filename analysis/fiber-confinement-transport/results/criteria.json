@@ -66,17 +66,32 @@
       "accepted": false,
       "max_overlap_um": 4.962654835303885,
       "window": null
+    },
+    "R5": {
+      "case": "edge-g1p85-n131072-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 3.1613481311131357,
+      "window": {
+        "cycles": 20,
+        "mean_um": 6.92991378110912,
+        "sd_um": 37.45184395428638,
+        "ci95_half_um": 17.528002517596796,
+        "low_um": -10.598088736487677,
+        "high_um": 24.457916298705918,
+        "lag1": -0.275442152754924
+      }
     }
   },
   "missing": [
     "R3",
-    "R5",
     "R6"
   ],
   "C4": {
     "R1": true,
     "R2": true,
-    "R4": false
+    "R4": false,
+    "R5": true
   },
   "C1": {
     "pass": true,
