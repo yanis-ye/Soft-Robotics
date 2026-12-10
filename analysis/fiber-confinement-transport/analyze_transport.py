@@ -298,7 +298,8 @@ def evaluate(runs):
             verdict = "undetermined"
         report["friction"] = {"verdict": verdict, "reference_um": reference, "band_um": band}
     else:
-        report["friction"] = {"verdict": "not run", "reference_um": None, "band_um": None}
+        verdict = "not accepted" if friction else "not run"
+        report["friction"] = {"verdict": verdict, "reference_um": None, "band_um": None}
     return report
 
 
@@ -320,7 +321,7 @@ def write_outputs(runs, report, out_dir):
               "status", "accepted", "cycles", "mean_um", "sd_um", "ci95_half_um", "low_um",
               "high_um", "lag1", "mean_load_duty_percent", "max_overlap_um"]
     with (out_dir / "summary.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         for label, run in runs.items():
             plan, stats = run["plan"], report["runs"][label]["window"] or {}

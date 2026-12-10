@@ -144,6 +144,12 @@ class DecisionRules(unittest.TestCase):
         self.runs.write("R4", ARCHIVED["2p18"])
         self.assertEqual(self.evaluate()["friction"]["verdict"], "friction-independent")
 
+    def test_stopped_friction_run_is_reported_as_not_accepted(self):
+        self.write_consistent()
+        self.assertEqual(self.evaluate()["friction"]["verdict"], "not run")
+        self.runs.write("R4", ARCHIVED["2p18"][:9], status="hard_stop")
+        self.assertEqual(self.evaluate()["friction"]["verdict"], "not accepted")
+
     def test_control_drift_threshold(self):
         self.write_consistent(skip=("R1",))
         self.runs.write("R1", [-31.4] + [12.0] * 19, loads=[4.6] + [0.0] * 19)
