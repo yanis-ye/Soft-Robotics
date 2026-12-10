@@ -1,0 +1,76 @@
+{
+  "case": "edge-g1p80-n131072-m101-k2-p20-mu0",
+  "solver_sha256": "ac967852fc0c53dadda1facf0a78ddce355a6aacb11d71b26f02fb4975abf10a",
+  "mode_solver_overlay": {
+    "dataStride": 1024,
+    "driveAmplitudeT": 0.018,
+    "driveFieldLaw": "bho",
+    "driveFrequencyHz": 3.5,
+    "driveRotationSign": 1,
+    "freq": 3.5,
+    "magnetizationRhoCoeffs": "0.55,0.95",
+    "magnetizationRhoMode": "blocks",
+    "magnetizationRhoSegments": 2,
+    "p0InitialWallState": "free",
+    "saveRodData": true
+  },
+  "status": "hard_stop",
+  "cycles_completed": 9,
+  "wall_clock_s": 3991.3,
+  "command": [
+    "python",
+    "-B",
+    "<outputs>\\fiber-edge-101-long_2026-12-08\\launch_long.py",
+    "<outputs>\\fiber-continuous-contact_2026-12-08\\run_edge.py",
+    "--msf",
+    "<msf-3a5d646>",
+    "--analysis",
+    "<repo>\\analysis\\fiber-wall-contact",
+    "--binary",
+    "<outputs>\\fiber-continuous-contact_2026-12-08\\simDER_edge.exe",
+    "--output",
+    "<work>\\cases\\edge-g1p80-n131072-m101-k2-p20-mu0",
+    "--gap-mm",
+    "1.80",
+    "--vertices",
+    "101",
+    "--steps-per-cycle",
+    "131072",
+    "--cycles",
+    "20",
+    "--normal-stiffness-factor",
+    "2.0",
+    "--node-stride",
+    "1024",
+    "--friction",
+    "0.0"
+  ],
+  "started_local": "2026-12-10T09:31:43",
+  "ended_local": "2026-12-10T10:38:14",
+  "process_returncode": 7,
+  "native_manifest_status": "failed",
+  "native_manifest_error": null,
+  "native_run_id": "fce18b737658ccf125d0090fedd0f0fbe978a7653c14ca2b60b67edb731343b3",
+  "cycles_table_method": "cycles_table.partial (same union_duty rule over closed native cycles)",
+  "audit_summary": null,
+  "local_outputs_sha256": {
+    "datafiles/diag.txt": {
+      "sha256": "cc218e7354019c8c191f0b3d6442eeb13f05d67e8cee41850ad1f34b454731c0",
+      "size_bytes": 879067493
+    },
+    "simulator.log": {
+      "sha256": "b7ef71d17880edbc16e470ba2192d26b7172f89e769381d6fc335330bda5be82",
+      "size_bytes": 170080271
+    },
+    "datafiles/p0_cycles.csv": {
+      "sha256": "42c43b996183b4dadbf4e03d0086c31180c0a26eff55b2e2cb4af9b9312bec99",
+      "size_bytes": 1087
+    }
+  },
+  "local_storage": "diag.txt and simulator.log kept locally, compacted losslessly with Windows WOF/LZX",
+  "runner_sha256": {
+    "launch_long.py": "ab06fe969dbffc750f37620eabea243b25ae22ec1ab5ebc7100a66ed8c828c50",
+    "run_edge.py": "454865114d2be8c91f30a307a91085577e5301d50eb597e8ad6dd3966fd5f4b5",
+    "run_aligned.py": "1a57458e0727465d7addbbfab273ae721491626fad0bab8dd4ac370d7c948d8b"
+  }
+}
