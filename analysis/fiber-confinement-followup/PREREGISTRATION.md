@@ -126,4 +126,5 @@ python -B analysis/fiber-confinement-followup/operating_characteristics.py      
 
 ## 改动记录
 
-暂无。
+- 2026-12-11，R8 启动时（本条记录时还没有看过 R7–R10 的任何结果）：归档运行器 `run_edge.py` 只接受 0.5、1、2、4 倍罚刚度。R8 改由包装脚本 `tools/run_edge_k8.py` 启动，它只放宽这一项检查。R8 的输入仍须与 `prepare` 生成的登记输入逐字段一致，分析脚本会核对；`run.json` 记录包装脚本的哈希。判据和其余算例不变。
+- 2026-12-11：运行所在电脑上的会话在本文件提交前约 2 分钟，另行登记了 F1–F3（[FOLLOWUP.md](../fiber-confinement-transport/FOLLOWUP.md)），启动约 2 分钟后、任何周期完成前撤回，没有数据。

@@ -1,5 +1,7 @@
 # 补充算例 F1–F3：预注册
 
+> **已撤回。** F1–F3 于 2026-12-11 启动约 2 分钟后、任何周期完成之前全部停止，没有数据。补充研究改按 [R7–R10 的预注册](../fiber-confinement-followup/PREREGISTRATION.md)执行。本文件和同目录的 `analyze_followup.py`、`test_analyze_followup.py` 只作记录保留，不参与任何判定。
+
 登记于 2026-12-11，F1–F3 开始运行之前，以本文件首次提交的时间为准。原预注册 [PREREGISTRATION.md](PREREGISTRATION.md) 及其判据 C1–C4 不变；本文件只增加新算例，不改写 R1–R6 的结论。
 
 ## 为什么补这三个算例
