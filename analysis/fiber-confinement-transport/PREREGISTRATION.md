@@ -145,3 +145,7 @@ cd analysis/fiber-confinement-transport && python -B -m unittest
 - 第二条用合成数据检查判定规则。
 
 两者都只用 Python 标准库。
+
+## 改动记录
+
+- 2026-12-10，R1、R2、R4 的结果出来之后：R4 未通过验收时，脚本原先把无摩擦对照标为 `not run`，现改为 `not accepted`；结果表改用 LF 行尾。两处都只改输出，判据和结论等级的计算不变。

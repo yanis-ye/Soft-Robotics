@@ -160,7 +160,7 @@
     ]
   },
   "friction": {
-    "verdict": "not run",
+    "verdict": "not accepted",
     "reference_um": null,
     "band_um": null
   }
