@@ -2,7 +2,7 @@
 
 # 研究逻辑线：我的研究 × Bertoldi · Suo · Wood
 
-Dec 11, 2026 · @yanis
+Dec 11, 2026 · yanis
 
 ## 一句话主线
 
@@ -16,7 +16,7 @@ Dec 11, 2026 · @yanis
 
 | 方向 | 你做了什么 | 产出与状态 |
 | --- | --- | --- |
-| 磁控软纤维机器人（NSFC 青年学生基础研究项目，学生负责人） | C++ 三维离散弹性杆求解器，耦合弹性、磁驱动与阻力理论流体力学；神经网络引导的磁化优化；同一根固定磁化的纤维靠场输入切换摆动、滚动、爬行；12 月的预注册模拟显示，外场不变、只改环形通道间隙，同一纤维就在离壁漂移、贴壁负向输运和贴壁正向输运之间切换 | 仿真与体外实验吻合；第一作者稿件（Extreme Mechanics Letters，修改中）；受限输运六个算例 12-10 跑完，数据已公开 |
+| 磁控软纤维机器人（NSFC 青年学生基础研究项目，学生负责人） | C++ 三维离散弹性杆求解器，耦合弹性、磁驱动与阻力理论流体力学；神经网络引导的磁化优化；同一根固定磁化的纤维靠场输入切换摆动、滚动、爬行；12 月的预注册模拟中，外场不变，环形通道全间隙从 1.90 mm 收窄到 1.80 mm，纤维从离壁慢漂移变为持续贴壁的负向输运（1.75 mm 时转为正向，只是观察） | 仿真与体外实验吻合；第一作者稿件（Extreme Mechanics Letters，修改中）；受限输运六个算例 12-10 跑完，数据已公开 |
 | 低雷诺数微机器人（USTC Liu Wang 组） | Janus 水凝胶微球的磁取向阈值场与半径的关系，低雷诺数输运与布朗涨落 | Nature Communications 2025（方程推导）；Soft Science 2026（参与初稿） |
 | 软体医疗器件（UCLA Ximin He 组） | 人工眼外肌的眼球–肌肉–肌腱耦合模型，指出力臂是主控变量；三段串联设计 J 形被动曲线；Ø18 mm 兔眼台架；双层溶胀补片的心脏短轴有限元 | 兔活体约 20 mT 外展 16.5°，与模型一致（团队测量）；补片使中度工况室间隔曲率半径降 46.6% |
 | 水凝胶化学力学理论（UCLA） | 盐致溶胀统计力学模型：独立重写求解器，发现 6 个缺陷，找到推翻原机制结论的反例，用 Masuda 2001 的 69 个 PVA 数据点标定（χ²/自由度 1.20） | 第一作者修订稿（Ye, Liu, He\*）；预测二价硝酸盐在 2.1–2.7 M 发生体积塌缩 |
@@ -116,7 +116,7 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 
 **一个器件把三层串起来**：博士阶段可以围绕一根毫米级软探针展开。材料层定它在体液里的刚度和组织能承受的压力，几何层让它只靠一次推进就在分叉处选对支路，机器层把它做出来，并让它报告自己压了多重。对应到下面的课题，C 是几何核心，A 给出界限，D 负责测量。
 
-**英文版主线**（面试开场或 SOP 首段可用）：
+**英文版主线**（AI 写的；面试开场可参考，Harvard SOP 不能用）：
 
 > In the body, a soft device gets very few inputs, often one magnetic field or one push, so where it goes, how it moves and how hard it presses on tissue must be built into its material, its geometry and its construction. I build the models that connect these three layers, and the tests that could prove them wrong.
 
@@ -128,7 +128,7 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 | --- | --- | --- | --- |
 | A. 类脑组织的接触安全包络（Suo 主，Wood 测试） | 细长软器件以不同尖端半径和速度压、滑过剪切模量约 1 kPa 的软组织时，何时从可逆变形进入裂纹、刺入或疲劳损伤？ | 盐调控 PVA 的自由能模型，可设计模量与韧性可调的组织仿体（贺组前期工作中，盐的种类使同一 PVA 凝胶韧性差约 9000 倍、模量差约 100 倍）；眼外肌模型里的失效瓶颈分析 | 用断裂力学做量纲分析，预期损伤方式由尖端半径与断裂能/模量之比 Γ/(μR) 控制；在仿体上用压头实验检验这条临界线 |
 | B. 溶胀写入的曲率（Suo × Bertoldi） | 递送后能否用溶胀在体内补回或改写探针曲率？可达曲率和时间尺度的上限是什么？ | 你的筛选负结果：溶胀要直接选支需 R ≤ 0.29 mm，参数扫描最好只到 0.476 mm；但补偿导管内 7–19% 的黏弹曲率损失可能可行（计划中标为粗估） | 把黏弹损失模型和凝胶扩散–大变形耦合理论联立，画出“凝胶厚度–模量–恢复时间”的可行区；自由溶胀应变用你的盐致模型给出 |
-| C. 接触与受限决定的模式选择（Bertoldi 主） | 一个输入下，接触和受限怎样决定步态与选支？能否用几何和多稳态把选择做成有裕度的离散开关？ | 三步态纤维；受限输运模拟（全间隙 1.75–1.90 mm 内输运方向和贴壁状态两次改变）；选支闭式 D\* 与出口姿态容差；两级变号规则；十倍台架的事先写定判据 | 画模式相图（场强 × 频率 × 通道宽度；曲率 × 后退距离 × 分叉几何），把最坏情况裕度写成优化问题；在探针上加一段双稳态，用缩比桌面模型检验选择是否变得离散、对出口误差不敏感 |
+| C. 接触与受限决定的模式选择（Bertoldi 主） | 一个输入下，接触和受限怎样决定步态与选支？能否用几何和多稳态把选择做成有裕度的离散开关？ | 三步态纤维；受限输运模拟（全间隙 1.75–1.90 mm 内贴壁状态变一次、输运方向变两次）；选支闭式 D\* 与出口姿态容差；两级变号规则；十倍台架的事先写定判据 | 画模式相图（场强 × 频率 × 通道宽度；曲率 × 后退距离 × 分叉几何），把最坏情况裕度写成优化问题；在探针上加一段双稳态，用缩比桌面模型检验选择是否变得离散、对出口误差不敏感 |
 | D. 知道自己压多重的毫米级软探针（Wood 主，Bertoldi 格栅） | 能否在毫米级探针里集成柔性格栅，从形变反推接触应力，并在课题 A 的仿体里检验安全包络？ | 蜂窝网络力反演（非线性适用范围、可观测性、贝叶斯重建）；你在同一笔记里提出的磁贴片标定 | 先在桌面尺度做带格栅的软探针，用已知力和磁贴片标定，再用 Wood 组的层压工艺缩到毫米级 |
 | E. 细丝缠绕锚定（Wood × Bertoldi，理论切入口） | 充液细丝阵列的缠绕成功率如何由丝长、自然曲率和驱动决定？能否在软管腔里不刺穿组织地临时锚定？ | 离散弹性杆加接触求解器，已在纤维和选支问题上验证 | 复现 Becker 等的缠绕统计，再把目标换成软管腔，与钩爪刺入式锚定对照 |
 
@@ -136,7 +136,9 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 
 ## 怎么用
 
-这条线最直接的用处是 Harvard SEAS 的 MSME 博士申请：[GSAS 页面](https://gsas.harvard.edu/program/materials-science-and-mechanical-engineering)写的截止时间是 Dec 15, 2026 下午 5:00（未写时区），距今 7 天。三位的主要教学领域都是 MSME，一份申请可以同时写到三位。
+这条线最直接的用处是 Harvard SEAS 的 MSME 博士申请：[GSAS 页面](https://gsas.harvard.edu/program/materials-science-and-mechanical-engineering)写的截止时间是 Dec 15, 2026 下午 5:00（美东时间，SEAS 申请页注明），距今 4 天。三位的主要教学领域都是 MSME，一份申请可以同时写到三位。
+
+**Harvard 的 AI 规定**（12-10 查到）：GSAS 要求 SOP 和 CV 由申请人本人撰写，生成式 AI 只能提小修改、查语法。本文里 AI 写的英文段落，即英文版主线、Why Harvard 草稿和穿刺研究的 SOP 示例，只说明内容能讲到哪一步，Harvard SOP 不能照用，句子要你自己写。规定原文和哪些事可以请 AI 做，见 [Harvard SOP 资料](https://claude.ai/artifact/6GPdu4XC9C271s6nh2g2Mb)。
 
 **建议的主次：Bertoldi 主位，Suo 第二，Wood 第三。**
 
@@ -147,11 +149,11 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 
 **SOP 结构**：第一段用一个问题开头（脑组织的安全接触，或“一个输入如何决定行为”）；中间按材料、几何、机器三层各写一段证据，每段只用一个可核实的数字；然后是 Why Harvard；最后一句长期目标。
 
-**Why Harvard 英文草稿**（约 170 词，按你的口吻改）：
+**Why Harvard 英文草稿**（约 170 词，AI 写于查到 Harvard 规定之前；Harvard SOP 不能照用）：
 
-> In the body, a soft device receives very few inputs: one magnetic field, or one push from a catheter. What it does, and how hard it presses on tissue, must therefore be written in advance into its material, its geometry, and its construction. Harvard is where these three layers meet. Professor Bertoldi's work on physically intelligent underactuated robots shows how a single input can be sequenced into many behaviors by design. I would extend this logic to slender devices, whose branch selection I have captured in a closed-form rule and whose gait switching I have simulated and seen in vitro, and whose transport, in my preregistered simulations, switches from slow drift to sustained wall-driven motion when the channel narrows by 0.1 mm. Professor Suo's theory of gels rests on the same Flory–Rehner free energy that my salt-swelling model recovers when salt vanishes, and his recent work on adhesion between soft materials and tissues would help me define what tissue can safely bear. Professor Wood's millimeter-scale fabrication would let me test whether a fabricated device keeps its designed geometry and can report the force it applies. I would bring models checked against independent numerics and judged by criteria fixed before each experiment.
+> In the body, a soft device receives very few inputs: one magnetic field, or one push from a catheter. What it does, and how hard it presses on tissue, must therefore be written in advance into its material, its geometry, and its construction. Harvard is where these three layers meet. Professor Bertoldi's work on physically intelligent underactuated robots shows how a single input can be sequenced into many behaviors by design. I would extend this logic to slender devices, whose branch selection I have captured in a closed-form rule and whose gait switching I have simulated and seen in vitro. Professor Suo's theory of gels rests on the same Flory–Rehner free energy that my salt-swelling model recovers when salt vanishes, and his recent work on adhesion between soft materials and tissues would help me define what tissue can safely bear. Professor Wood's millimeter-scale fabrication would let me test whether a fabricated device keeps its designed geometry and can report the force it applies. I would bring models checked against independent numerics and judged by criteria fixed before each experiment.
 
-**套磁**：你 10 月的套磁记录把 Wood、Bertoldi 列在 Harvard 的 9 位老师里，Suo 不在其中。只剩 7 天，SOP 比新邮件更重要；如果要给 Suo 发，写一段就够：盐致溶胀模型加一个具体问题（例如课题 A）。
+**套磁**：你 10 月的套磁记录把 Wood、Bertoldi 列在 Harvard 的 9 位老师里，Suo 不在其中。只剩 4 天，SOP 比新邮件更重要；如果要给 Suo 发，写一段就够：盐致溶胀模型加一个具体问题（例如课题 A）。
 
 **面试**：准备三件可以当场推的东西：D\* 的矢高推导、出口多倾 √(1.5g/R) 的四点接触推导、盐致模型里推翻原结论的那个反例。
 
@@ -161,7 +163,7 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 - 人工眼外肌是硅橡胶体系，活体测量由团队完成；水凝胶写 helped fabricate。不用 7.7 倍；NSFC 写 150 项之一。
 - 盐致理论写清分工：框架由刘子潇建立，你做独立重实现、纠错、反例、标定和第一作者修订。
 - 神经接口部分写成对已发表器件的力学分析，不写“论文有误”；蜂窝笔记注明全是合成数据，原文是未经同行评审的预印本。
-- 受限输运写成“预注册模拟”，附上罚刚度和摩擦系数是暂定值；不写实验观测，不写摩擦机理，1.75 和 1.85 mm 的结果只当观察写。
+- 受限输运写成“预注册模拟”，附上罚刚度和摩擦系数是暂定值；不写实验观测，不写摩擦机理，1.75 和 1.85 mm 的结果只当观察写。不写成“收窄就会反向输运”，因为 1.75 mm 时方向相反；写之前先亲手复算一个算例。
 
 ## 截止前的小研究：组织安全的标度分析
 
@@ -185,11 +187,11 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 
 **和 Suo 的另一个接口**：Chen、Wang、Suo（Extreme Mechanics Letters 2017）用断裂能与断裂功之比 Γ/W\* 定义了一个材料长度，裂口比它短时，材料的可拉伸性几乎不受影响。Γ/μ 也是断裂能除以单位体积的能量，属于同一类长度，面试时可以顺着这条线谈。
 
-**SOP 里怎么写**（已按 12-09 的结果改写；等你自己复算、能讲清每一步之后再用）：
+**SOP 里怎么写**（AI 写的示例，只说明这项结果能讲到哪一步；Harvard SOP 不能照用，要你自己写）：
 
 > This winter I set up a preregistered test of how the force needed to break through brain tissue should scale with probe size, using published in vivo measurements. The five available diameters could not separate a fracture-controlled law from a stiffness-controlled one, and a power check showed that a dataset of that size rarely could. That is the experiment I want to design at Harvard: probes spanning the millimeter-scale crossover set by tissue toughness over modulus, tested in gels of known toughness, joining Professor Suo's work on soft fracture with Professor Wood's on gentle millimeter-scale devices.
 
-**排期**：12/8–9 做完三步，12/10 把这句话放进 SOP。
+**排期**：12-09 的复核判为无法判断（缺 7.5、35 μm 两组活体数据），12-10 起改做下一节的纤维受限模拟。
 
 **本节来源**
 
@@ -215,14 +217,14 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 | 1.80 mm | 已有算例，1.09 μs | 每周期加载约 12.5% | −152.5 ± 35.5 | 4.49 |
 | 1.80 mm | R3，0.545 μs | 每周期加载 11.1–14.1% | −128.6 ± 38.5 | 4.91 |
 | 1.80 mm | R2，4 倍罚刚度 | 每周期加载约 12.1% | −146.0 ± 25.5 | 3.21 |
-| 1.80 mm | R4，壁面无摩擦 | 第 10 周期重叠超过 5 μm，求解器硬停止，未通过验收 | 不足 10 周期 | 4.96 |
+| 1.80 mm | R4，壁面无摩擦 | 第 10 周期重叠超过 5 μm，求解器硬停止，未通过验收 | 不足 10 周期 | 4.96（前 9 周期） |
 | 1.75 mm | R6，2.18 μs，2 倍罚刚度 | 全程贴壁，加载约 21.9% | +174.4 ± 8.5 | 4.32 |
 
 **判据**：方向判据 C1 成立（1.80 mm 四个算例的 95% 区间都在零以下）；量级判据 C2 成立（最大与最小幅值之比 1.23，上限 2）；宽间隙对照 C3 成立。按登记规则，结论等级为“方向、量级和对照都成立”。
 
 **按登记措辞的结论**：同一离散下，全间隙从 1.90 mm 收窄到 1.80 mm，纤维由第 5 周期起不贴壁的慢漂移（+1.29 μm/周期），变为持续贴壁的负向输运（−124.2 至 −152.5 μm/周期）；方向和量级在 3 档时间步、两档罚刚度下一致。接触罚刚度和摩擦系数为暂定值，未经实验标定，也没有台架实验。
 
-**描述性观察**（登记时定为只报告、不下结论）：1.75 mm 时纤维仍全程贴壁，但输运转为正向，约 +174 μm/周期；1.85 mm 时纤维两周期后离壁，回到与 1.90 mm 相同的慢漂移。也就是说，在 0.15 mm 的间隙范围内，输运方向和贴壁状态各变了一次。
+**描述性观察**（登记时定为只报告、不下结论）：1.75 mm 时纤维仍全程贴壁，但输运转为正向，约 +174 μm/周期；1.85 mm 时纤维两周期后离壁，回到与 1.90 mm 相同的慢漂移。也就是说，在 0.15 mm 的间隙范围内，贴壁状态变了一次（1.85 到 1.80 mm），输运方向变了两次（慢的正向漂移、负向、正向）。
 
 **能说和不能说的**
 
@@ -232,11 +234,11 @@ Wood 组补的是你自己写下的缺口：制备与测试。你在 Stanford SO
 - 量级判据检验的是“量级一致”，不是时间步收敛，识别不出 1.5 倍以内的差别。
 - 1.75 和 1.85 mm 的结果只能当观察写，不能写成已确立的规律。
 
-**SOP 里可以这样写**（英文，按你的口吻改）：
+**下一步**：在 1.75 和 1.85 mm 之间加密间隙，并给 1.75 mm 补第二档时间步，找出输运方向翻转的位置（桥一：同一输入，几何选择行为）。罚刚度和摩擦系数要靠台架标定，正是 Wood 组的制备与测试能补的缺口（桥三）。本轮壁面是刚性的，换成水凝胶或接近组织模量的软壁，就接到 Suo 的软材料与组织接触（桥二）。
 
-> In preregistered simulations of a magnetic fiber in an annular channel, narrowing the gap from 1.90 to 1.80 mm turned a slow drift of about 1 μm per cycle into sustained wall contact and transport of 120–150 μm per cycle in the opposite direction, with the same direction and magnitude across three time steps and two contact stiffnesses. The input never changed; confinement alone selected the behavior. I want to turn this into a design rule, and test it on a bench.
+**写进 SOP 时**：句子要你自己写（Harvard 规定 SOP 须本人撰写，AI 只能提小修改、查语法）。能写到的范围：预注册模拟中全间隙 1.90 对 1.80 mm 的比较，方向和量级在三档时间步、两档罚刚度下一致；同时写明罚刚度和摩擦系数是暂定值、没有台架实验，不写机理。写之前先亲手复算一个算例。
 
-**数据与复算**：输入、逐周期数据和判定结果在 [Soft-Robotics 仓库 claude/project-thread-wt4dgt 分支](https://github.com/yanis-ye/Soft-Robotics/tree/claude/project-thread-wt4dgt/analysis/fiber-confinement-transport)，判据见同目录的 [PREREGISTRATION.md](https://github.com/yanis-ye/Soft-Robotics/blob/claude/project-thread-wt4dgt/analysis/fiber-confinement-transport/PREREGISTRATION.md)。逐步诊断和求解器日志留在本机，只公开哈希。复现检查中，新跑的第 1 周期与归档结果逐字节一致。
+**数据与复算**：结果页、判据、输入和逐周期数据都在 [PR 1](https://github.com/yanis-ye/Soft-Robotics/pull/1) 的分支上，见[结果页](https://github.com/yanis-ye/Soft-Robotics/blob/claude/project-thread-m53hfm/analysis/fiber-confinement-transport/README.md)、[PREREGISTRATION.md](https://github.com/yanis-ye/Soft-Robotics/blob/claude/project-thread-m53hfm/analysis/fiber-confinement-transport/PREREGISTRATION.md)和[数据目录](https://github.com/yanis-ye/Soft-Robotics/tree/claude/project-thread-m53hfm/analysis/fiber-confinement-transport)。逐步诊断和求解器日志留在本机，只公开哈希。复现检查中，新跑的第 1 周期与归档结果逐字节一致。
 
 ## 参考文献
 
