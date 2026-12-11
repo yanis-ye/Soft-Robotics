@@ -45,3 +45,7 @@ python -B analysis/fiber-confinement-transport/analyze_followup.py
 ```
 
 脚本只用标准库。它核对 F1–F3 的输入字段，读取 `runs-followup/<编号>/` 下与 R1–R6 相同的五个文件，写出 `results/followup.json` 和 `results/followup-summary.csv`。
+
+## 改动记录
+
+- 2026-12-11：F1–F3 启动约 2 分钟后，在任何周期完成之前全部停止，没有数据，也不会发布。补充研究改按 [analysis/fiber-confinement-followup/PREREGISTRATION.md](../fiber-confinement-followup/PREREGISTRATION.md) 登记的 R7–R10 执行，本文件的判据不再使用。
