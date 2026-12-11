@@ -1,0 +1,131 @@
+{
+  "schema": "msf-p0-common/1",
+  "name": "common_bbhf_csf",
+  "units": "SI",
+  "shared": {
+    "geometry": {
+      "rod_length_m": 0.0065,
+      "rod_radius_m": 0.0005,
+      "shape": "straight"
+    },
+    "material": {
+      "young_modulus_pa": 100000.0,
+      "poisson_ratio": 0.5,
+      "density_kg_m3": 1000.0
+    },
+    "magnetization": {
+      "remanence_a_m": [
+        120000.0,
+        0.0,
+        0.0
+      ],
+      "spatial_distribution": "uniform_rest_tangent",
+      "mu_zero_scale": 1.0,
+      "magnetic_edge_start": 0
+    },
+    "gravity": {
+      "effective_acceleration_m_s2": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "csf": {
+      "density_kg_m3": 1000.0,
+      "dynamic_viscosity_pa_s": 0.001,
+      "ambient_velocity_m_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drag_model": "unsteady",
+      "added_mass": false,
+      "fsi_model": "off",
+      "rotational_damping_n_m_s": 0.0
+    },
+    "channel": {
+      "inner_radius_m": 0.0056,
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eccentricity_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "curvature_m_inv": 0.0
+    },
+    "contact": {
+      "model": "sweptAnnulus",
+      "normal_stiffness_n_m2": 28152553.84615385,
+      "normal_damping_n_s_m2": 0.0,
+      "activation_distance_m": 1e-07,
+      "friction_model": "regularized",
+      "friction_coefficient": 0.0,
+      "friction_regularization_velocity_m_s": 0.0001,
+      "friction_tangent_stiffness_n_m2": 152307692.30769232
+    },
+    "mesh": {
+      "num_vertices": 101
+    },
+    "numerics": {
+      "time_step_s": 2.1798270089285713e-06,
+      "total_time_s": 5.714287894112723,
+      "force_tolerance_scale": 1e-06,
+      "relative_tolerance": 1e-06,
+      "max_newton_iterations": 100,
+      "convergence_mode": "scaled",
+      "convergence_absolute_n": 1e-12,
+      "convergence_relative": 1e-06,
+      "newton_fail_closed": true,
+      "newton_line_search": true,
+      "end_node_mass": "halved"
+    },
+    "output": {
+      "render": false,
+      "save_data": true,
+      "save_diagnostics": true
+    }
+  },
+  "conditions": {
+    "gap_m": [
+      0.0018000000000000002
+    ],
+    "flow_peak_velocity_m_s": [
+      0.0,
+      0.003,
+      0.0065,
+      0.01
+    ],
+    "flow_frequency_hz": [
+      1.0,
+      1.25
+    ],
+    "flow_phase_rad": [
+      0.0,
+      1.5707963267948966,
+      3.141592653589793,
+      4.71238898038469
+    ]
+  },
+  "parameter_status": {
+    "shared.material.density_kg_m3": "provisional",
+    "shared.material.poisson_ratio": "provisional",
+    "shared.magnetization.remanence_a_m": "provisional",
+    "shared.magnetization.spatial_distribution": "provisional",
+    "shared.contact.model": "provisional",
+    "shared.contact.normal_stiffness_n_m2": "provisional",
+    "shared.contact.normal_damping_n_s_m2": "provisional",
+    "shared.contact.friction_model": "provisional",
+    "shared.contact.friction_coefficient": "provisional",
+    "shared.contact.friction_regularization_velocity_m_s": "provisional",
+    "shared.contact.friction_tangent_stiffness_n_m2": "provisional"
+  }
+}
