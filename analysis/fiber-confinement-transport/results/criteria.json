@@ -1,0 +1,167 @@
+{
+  "runs": {
+    "2p18": {
+      "case": "edge-g1p80-n131072-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 4.669729141172467,
+      "window": {
+        "cycles": 20,
+        "mean_um": -124.2200698809028,
+        "sd_um": 87.51617074090518,
+        "ci95_half_um": 40.95882870144908,
+        "low_um": -165.17889858235188,
+        "high_um": -83.26124117945372,
+        "lag1": -0.1539304884049031
+      }
+    },
+    "1p09": {
+      "case": "edge-g1p80-n262144-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 4.491920792603319,
+      "window": {
+        "cycles": 20,
+        "mean_um": -152.4788627047462,
+        "sd_um": 75.77904954680373,
+        "ci95_half_um": 35.46568689271303,
+        "low_um": -187.94454959745923,
+        "high_um": -117.01317581203318,
+        "lag1": -0.04434855209641552
+      }
+    },
+    "R1": {
+      "case": "edge-g1p90-n131072-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 2.7909390599442987,
+      "window": {
+        "cycles": 20,
+        "mean_um": 0.3947987568354806,
+        "sd_um": 4.011389008893007,
+        "ci95_half_um": 1.8773878459164504,
+        "low_um": -1.4825890890809696,
+        "high_um": 2.272186602751931,
+        "lag1": -0.005347978044899555
+      }
+    },
+    "R2": {
+      "case": "edge-g1p80-n131072-m101-k4-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 3.2091397588873,
+      "window": {
+        "cycles": 20,
+        "mean_um": -146.02673608172057,
+        "sd_um": 54.416731384629486,
+        "ci95_half_um": 25.46781423828958,
+        "low_um": -171.49455032001015,
+        "high_um": -120.558921843431,
+        "lag1": 0.43581084953773
+      }
+    },
+    "R3": {
+      "case": "edge-g1p80-n524288-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 4.909432444555849,
+      "window": {
+        "cycles": 20,
+        "mean_um": -128.57783110667577,
+        "sd_um": 82.33646746748367,
+        "ci95_half_um": 38.53465294850739,
+        "low_um": -167.11248405518316,
+        "high_um": -90.04317815816839,
+        "lag1": 0.34733375984864057
+      }
+    },
+    "R4": {
+      "case": "edge-g1p80-n131072-m101-k2-p20-mu0",
+      "status": "hard_stop",
+      "accepted": false,
+      "max_overlap_um": 4.962654835303885,
+      "window": null
+    },
+    "R5": {
+      "case": "edge-g1p85-n131072-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 3.1613481311131357,
+      "window": {
+        "cycles": 20,
+        "mean_um": 6.92991378110912,
+        "sd_um": 37.45184395428638,
+        "ci95_half_um": 17.528002517596796,
+        "low_um": -10.598088736487677,
+        "high_um": 24.457916298705918,
+        "lag1": -0.275442152754924
+      }
+    },
+    "R6": {
+      "case": "edge-g1p75-n131072-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 4.319112202908447,
+      "window": {
+        "cycles": 20,
+        "mean_um": 174.40731839156496,
+        "sd_um": 18.262056417669612,
+        "ci95_half_um": 8.546905494322727,
+        "low_um": 165.86041289724224,
+        "high_um": 182.95422388588767,
+        "lag1": 0.27108050057035576
+      }
+    }
+  },
+  "missing": [],
+  "C4": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true
+  },
+  "C1": {
+    "pass": true,
+    "runs": {
+      "2p18": true,
+      "1p09": true,
+      "R2": true,
+      "R3": true
+    }
+  },
+  "C2": {
+    "pass": true,
+    "common_cycles": 20,
+    "mean_magnitude_um": {
+      "2p18": 124.2200698809028,
+      "1p09": 152.4788627047462,
+      "R2": 146.02673608172057,
+      "R3": 128.57783110667577
+    },
+    "ratio": 1.2274897514623586
+  },
+  "C3": {
+    "pass": true,
+    "cycles": [
+      5,
+      20
+    ],
+    "mean_um": 1.2892075790226225,
+    "max_load_duty_percent": 0.0
+  },
+  "conclusion": {
+    "level": "magnitude+control",
+    "time_steps": 3,
+    "stiffness_multiples": [
+      2,
+      4
+    ]
+  },
+  "friction": {
+    "verdict": "not accepted",
+    "reference_um": null,
+    "band_um": null
+  }
+}

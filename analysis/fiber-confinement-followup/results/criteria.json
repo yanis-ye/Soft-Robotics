@@ -1,0 +1,126 @@
+{
+  "runs": {
+    "R10": {
+      "case": "edge-g1p75-n131072-m101-k4-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 3.1125509849187076,
+      "min_load_duty_percent": 21.97213505062163,
+      "window": {
+        "cycles": 20,
+        "mean_um": 152.4719811852764,
+        "sd_um": 10.079733291087866,
+        "ci95_half_um": 4.717460393099591,
+        "low_um": 147.7545207921768,
+        "high_um": 157.189441578376,
+        "lag1": 0.36326090289270446
+      }
+    },
+    "R7": {
+      "case": "edge-g1p80-n131072-m101-k4-p20-mu0",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 3.8618807756650444,
+      "min_load_duty_percent": 11.757189486156895,
+      "window": {
+        "cycles": 20,
+        "mean_um": 4.9896782467227725,
+        "sd_um": 107.27360299907534,
+        "ci95_half_um": 50.20559163213835,
+        "low_um": -45.215913385415575,
+        "high_um": 55.195269878861126,
+        "lag1": -0.2198752968397402
+      }
+    },
+    "R8": {
+      "case": "edge-g1p80-n131072-m101-k8-p20-mu0",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 2.2716251651408794,
+      "min_load_duty_percent": 10.339605854421276,
+      "window": {
+        "cycles": 20,
+        "mean_um": 3.2744293867981513,
+        "sd_um": 12.047045244915578,
+        "ci95_half_um": 5.638190729413079,
+        "low_um": -2.3637613426149278,
+        "high_um": 8.91262011621123,
+        "lag1": -0.1235500597109396
+      }
+    },
+    "R9": {
+      "case": "edge-g1p75-n262144-m101-k2-p20",
+      "status": "complete",
+      "accepted": true,
+      "max_overlap_um": 4.672315686071737,
+      "min_load_duty_percent": 21.736433685233077,
+      "window": {
+        "cycles": 20,
+        "mean_um": 172.76180979894056,
+        "sd_um": 16.113995389919474,
+        "ci95_half_um": 7.541581987466484,
+        "low_um": 165.22022781147407,
+        "high_um": 180.30339178640705,
+        "lag1": -0.019427807318491894
+      }
+    }
+  },
+  "missing": [],
+  "first_round_magnitudes_um": {
+    "2p18": 124.2200698809028,
+    "1p09": 152.4788627047462,
+    "R2": 146.02673608172057,
+    "R3": 128.57783110667577
+  },
+  "C4": {
+    "R10": true,
+    "R7": true,
+    "R8": true,
+    "R9": true
+  },
+  "M": {
+    "verdict": "friction-halves",
+    "reference_um": 124.2200698809028,
+    "strong_bound_um": -31.0550174702257,
+    "half_bound_um": -62.1100349404514,
+    "runs": {
+      "R7": "qualifies",
+      "R8": "qualifies"
+    },
+    "qualifying": [
+      "R7",
+      "R8"
+    ]
+  },
+  "G": {
+    "G1": {
+      "pass": true,
+      "runs": {
+        "R6": true,
+        "R9": true,
+        "R10": true
+      }
+    },
+    "G2": {
+      "pass": true,
+      "common_cycles": 20,
+      "mean_um": {
+        "R6": 174.40731839156496,
+        "R9": 172.76180979894056,
+        "R10": 152.4719811852764
+      },
+      "ratio": 1.143864709015841
+    },
+    "level": "direction+magnitude",
+    "members": [
+      "R6",
+      "R9",
+      "R10"
+    ],
+    "time_steps": 2,
+    "stiffness_multiples": [
+      2,
+      4
+    ]
+  }
+}
