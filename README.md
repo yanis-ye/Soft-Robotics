@@ -10,7 +10,7 @@
 - [磁纤维首次壁面加载的间隙对照](analysis/fiber-wall-contact/README.md)（2026-12，含复算脚本与逐周期结果）
 - [磁纤维连续杆边接触的 20 周期时间步对照](analysis/fiber-edge-time-step/README.md)
 - [环形通道收窄对磁纤维输运的影响](analysis/fiber-confinement-transport/README.md)（2026-12，判据在运行前[预注册](analysis/fiber-confinement-transport/PREREGISTRATION.md)）
-- [收窄输运续篇：壁面摩擦与 1.75 mm 反向](analysis/fiber-confinement-followup/README.md)（2026-12，判据在运行前[预注册](analysis/fiber-confinement-followup/PREREGISTRATION.md)；壁面摩擦判为至少减半，1.75 mm 一项等最后一个算例）
+- [收窄输运续篇：壁面摩擦与 1.75 mm 反向](analysis/fiber-confinement-followup/README.md)（2026-12，判据在运行前[预注册](analysis/fiber-confinement-followup/PREREGISTRATION.md)；去掉壁面摩擦后负向输运至少减半，1.75 mm 的正向输运方向和量级在两档时间步、两档罚刚度下一致）
 
 ## 两项磁纤维研究的参数对照
 
